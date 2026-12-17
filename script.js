@@ -74,6 +74,20 @@ const total = locations.length;
 const $ = id => document.getElementById(id);
 
 // ========================================
+// Randomize Campus Locations
+// ========================================
+
+// Fisher-Yates shuffle algorithm
+function shuffleLocations() {
+    for (let i = locations.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+
+        [locations[i], locations[j]] =
+            [locations[j], locations[i]];
+    }
+}
+
+// ========================================
 // Initialize Google Maps
 // ========================================
 
@@ -150,6 +164,9 @@ function update() {
 function reset() {
     clearInterval(timer);
 
+    // Randomize question order for every new game
+    shuffleLocations();
+
     // Remove previous answer rectangles
     rectangles.forEach(rectangle => {
         rectangle.setMap(null);
@@ -167,6 +184,7 @@ function reset() {
     $("feedback").className = "";
     $("setup").textContent = "";
 
+    // Display the first randomized question
     $("question").textContent =
         `Where is ${locations[0].name}?`;
 

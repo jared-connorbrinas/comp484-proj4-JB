@@ -1,4 +1,3 @@
-
 # CSUN Campus Challenge
 
 ## COMP 484 - Project 4: Google Maps API
@@ -17,6 +16,10 @@ The project uses the Google Maps JavaScript API to display the
 campus map, detect user interactions, and highlight correct
 building locations.
 
+The quiz randomizes the order of campus locations every time
+the player starts or restarts the game, making each playthrough
+more engaging.
+
 ## How to Play
 
 1. Read the campus location displayed in the question panel.
@@ -24,7 +27,7 @@ building locations.
 3. A green rectangle indicates a correct answer.
 4. A red rectangle reveals the correct location for an incorrect answer.
 5. Complete all five questions to receive your final score.
-6. Click "Restart Quiz" to play again.
+6. Click "Restart Quiz" to play again with a randomized question order.
 
 ## Campus Locations
 
@@ -38,16 +41,44 @@ building locations.
 
 - Interactive Google Maps integration
 - Five campus location questions
+- Randomized question order on every new game
+- Fisher-Yates shuffle algorithm
+- No duplicate questions during a playthrough
 - Double-click event detection
 - Green and red answer rectangles
 - Disabled map panning and zooming
 - Hidden building labels
 - Real-time score tracking
+- Answer history
 - Final score and percentage
 - Gameplay timer
 - Persistent high score using localStorage
 - Restart functionality
 - Responsive website layout
+
+## Extra Functionality
+
+### Randomized Questions
+
+The Fisher-Yates shuffle algorithm randomizes the order of
+the five campus locations whenever the quiz starts or restarts.
+Each location appears exactly once per game.
+
+### Gameplay Timer
+
+The timer tracks how long the player takes to complete
+all five questions and displays the completion time.
+
+### High Score
+
+The player's highest score is saved using localStorage,
+allowing the best score to remain available after refreshing
+or reopening the website.
+
+### Answer History
+
+The quiz records each answer and displays whether the
+player answered correctly or incorrectly.
 
 ## Technologies Used
 
@@ -63,7 +94,7 @@ building locations.
 | --- | --- |
 | index.html | Website structure and API integration |
 | style.css | Website styling and responsive layout |
-| script.js | Map initialization, quiz logic, scoring, and timer |
+| script.js | Map initialization, quiz logic, randomization, scoring, and timer |
 | README.md | Project documentation |
 
 ## Running Locally
