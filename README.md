@@ -1,11 +1,92 @@
+
 # CSUN Campus Challenge
 
-Starter project for COMP 484 Project 4. Assigned location: Arbor Grill (D5).
+## COMP 484 - Project 4: Google Maps API
 
-## Setup
-1. Replace YOUR_API_KEY in index.html with your own restricted Maps JavaScript API key. Enable billing and the API.
-2. Serve the folder using VS Code Live Server (port 5500). Test in Chrome.
-3. Verify all five building boundaries using the campus map. In setup mode double-clicking displays latitude and longitude. Collect the southwest and northeast corners of each building. Replace each null in script.js with an object of the form `{south: number, west: number, north: number, east: number}` using actual measured coordinates. The initial campus center is approximate; adjust zoom and center if needed.
-4. Test correct and incorrect guesses, final score, timer, restart, and high score. Publish only with appropriate website and API restrictions. Browser API keys are visible to visitors.
+### Live Website
 
-The building bounds are intentionally unfinished rather than fabricated. Review and personalize the code for the individual assignment. No live Google Maps test has been performed.
+[Play CSUN Campus Challenge](https://jared-connorbrinas.github.io/comp484-proj4-JB/)
+
+## Project Description
+
+CSUN Campus Challenge is an interactive map-based quiz that tests
+the player's knowledge of the California State University,
+Northridge campus.
+
+The project uses the Google Maps JavaScript API to display the
+campus map, detect user interactions, and highlight correct
+building locations.
+
+## How to Play
+
+1. Read the campus location displayed in the question panel.
+2. Double-click where you think the location is on the map.
+3. A green rectangle indicates a correct answer.
+4. A red rectangle reveals the correct location for an incorrect answer.
+5. Complete all five questions to receive your final score.
+6. Click "Restart Quiz" to play again.
+
+## Campus Locations
+
+- Arbor Grill (Assigned Location - D5)
+- University Library
+- Student Recreation Center
+- Bayramian Hall
+- Jacaranda Hall
+
+## Features
+
+- Interactive Google Maps integration
+- Five campus location questions
+- Double-click event detection
+- Green and red answer rectangles
+- Disabled map panning and zooming
+- Hidden building labels
+- Real-time score tracking
+- Final score and percentage
+- Gameplay timer
+- Persistent high score using localStorage
+- Restart functionality
+- Responsive website layout
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Google Maps JavaScript API
+- GitHub Pages
+
+## Project Files
+
+| File | Description |
+| --- | --- |
+| index.html | Website structure and API integration |
+| style.css | Website styling and responsive layout |
+| script.js | Map initialization, quiz logic, scoring, and timer |
+| README.md | Project documentation |
+
+## Running Locally
+
+1. Clone or download the repository.
+2. Open the project folder in Visual Studio Code.
+3. Configure a valid Google Maps JavaScript API key.
+4. Launch index.html using Live Server.
+5. Open the website in Google Chrome.
+
+## References
+
+- [Google Maps JavaScript API](https://developers.google.com/maps/documentation/javascript)
+- [Adding a Google Map](https://developers.google.com/maps/documentation/javascript/adding-a-google-map)
+- [Google Maps Event Listeners](https://developers.google.com/maps/documentation/javascript/examples/event-arguments)
+- [Drawing Rectangles](https://developers.google.com/maps/documentation/javascript/examples/rectangle-simple)
+
+## Author
+
+Jared Brinas
+
+California State University, Northridge
+
+COMP 484 - Web Development
+
+Fall 2026
